@@ -8,7 +8,6 @@
 
 <p>
   <a href="https://github.com/omkar333333/MACHINE-LEARNING-PROJECTS"><img src="https://img.shields.io/badge/Flagship_ML_Repo-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Flagship ML Repo" /></a>
-  <a href="https://omkar-portfolio-live.vercel.app"><img src="https://img.shields.io/badge/Live_Portfolio-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" /></a>
   <a href="mailto:omkarmote897@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email omkarmote897@gmail.com" /></a>
   <img src="https://img.shields.io/badge/Open_to_Internships-2EA043?style=for-the-badge" alt="Open to Internships" />
 </p>
@@ -125,6 +124,5 @@
 
 <p align="center">
   <a href="https://github.com/omkar333333"><img src="https://img.shields.io/badge/GitHub-omkar333333-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://omkar-portfolio-live.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Vercel-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:omkarmote897@gmail.com"><img src="https://img.shields.io/badge/Email-omkarmote897%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
